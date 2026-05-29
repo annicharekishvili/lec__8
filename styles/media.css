@@ -1,0 +1,22 @@
+@media only screen and (max-width: 1280px) {
+  .card {
+    width: 400px;
+  }
+
+  .card_flex_container {
+    justify-content: center;
+  }
+}
+
+@media only screen and (max-width: 580px) {
+  .card {
+    width: 250px;
+  }
+  nav {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}
